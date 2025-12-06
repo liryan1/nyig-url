@@ -1,0 +1,21 @@
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Url {
+  id          String   @id @default(auto()) @map("_id") @db.ObjectId
+  original    String
+  short       String   @unique
+  customAlias String?
+  createdAt   DateTime @default(now())
+}
+
+model Counter {
+  id    String @id @default(auto()) @map("_id") @db.ObjectId
+  count Int    @default(0)
+}
