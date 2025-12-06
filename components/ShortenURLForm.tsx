@@ -87,7 +87,7 @@ export function ShortenURLForm() {
               <FormItem>
                 <FormLabel>URL</FormLabel>
                 <FormControl>
-                  <Input placeholder="https://example.com" {...field} />
+                  <Input placeholder="https://ny-go.org" {...field} />
                 </FormControl>
                 <FormDescription>
                   Enter the URL you want to shorten
